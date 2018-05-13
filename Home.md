@@ -1,4 +1,4 @@
-Welcome to the PENDU-GAME wiki! \n
+Welcome to the PENDU-GAME wiki! 
 Start the game from the principale.java class
 Change the hidden worlds from the file mots.poo
 
